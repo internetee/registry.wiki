@@ -9,4 +9,4 @@ Registrar, registrant areas:
 * Google Chrome
 * Safari
 * Firefox
-* Edge
+* Microsoft Edge
