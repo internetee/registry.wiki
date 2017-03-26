@@ -1,4 +1,4 @@
-* https://google.github.io/styleguide/htmlcssguide.xml
+* https://google.github.io/styleguide/htmlcssguide.html
 * https://google.github.io/styleguide/jsguide.html
 * https://google.github.io/styleguide/xmlstyle.html
 * https://github.com/bbatsov/ruby-style-guide
