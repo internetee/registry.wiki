@@ -5,4 +5,4 @@
 * https://github.com/bbatsov/rails-style-guide
 
 Deviations:
-4 space indentation in HTML and CSS files
+4 space indentation in HTML, CSS and JavaScript files
