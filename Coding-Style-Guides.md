@@ -5,5 +5,5 @@
 * https://github.com/bbatsov/rails-style-guide
 
 Deviations:
-- Line width: 80
+- Line width: 100
 - 4 space indentation in HTML, CSS (incl. SCSS) and JavaScript files
