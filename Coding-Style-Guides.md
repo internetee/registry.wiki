@@ -7,3 +7,4 @@
 Deviations:
 - Line width: 100
 - 4 space indentation in HTML, CSS (incl. SCSS) and JavaScript files
+- Do not indent `<head>` and `<body>` since it's obvious they are nested in `<html>`.
